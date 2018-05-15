@@ -1,14 +1,3 @@
 Welcome to the DisplayWall wiki!
 
-
-#! /bin/bash
-
-while true; do
-ping -w 1 -c 1 www.google.com >/dev/null
-ret=$?
-if [ $ret -eq 0 ]
-then printf "$prefix is up"
-break;
-else printf "$prefix is donw \n"
-fi
-done
+chromium-browser --noerrdialogs --incognito --kiosk https://dakboard.com/app?p=5b4e29b33cda5776fd451e847c17c75b
